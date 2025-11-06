@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there, I'm Pham Phuong Quynh
 
-<!--
-**phamphuongquynh0307/phamphuongquynh0307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Intern / Fresher Fullstack Developer**
 
-Here are some ideas to get you started:
+Passionate about Web & Mobile Development.
+Focused on building scalable apps using NodeJS, NestJS, ExpressJS, Flutter, React, and NextJS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+-   **Frontend:** React.js, Next.js, Flutter
+-   **Backend:** Node.js, Express.js, NestJS
+-   **Database:** PostgreSQL, MySQL, MongoDB
+-   **Tools:** Git, Postman, VS Code, Docker (basic)
+
+---
+
+### About Me
+
+-   Currently learning and improving my backend & mobile development skills.
+-   Exploring Clean Architecture, RESTful APIs, and State Management (GetX, Provider).
+-   Open to collaboration on web/mobile projects or open-source contributions.
+-   Fun fact: I love clean code and dark mode.
+
+---
+
+### Connect with me
+
+* **Facebook:** [Facebook](https://www.facebook.com/qpham7286)
+* **Email:** [Pham Phuong Quynh's mail](phamphuongquynh0307@gmail.com)
+* **Portfolio:** (Coming Soon)
+
+---
+
+### Quote I live by
+
+> “First, solve the problem. Then, write the code.” – John Johnson
