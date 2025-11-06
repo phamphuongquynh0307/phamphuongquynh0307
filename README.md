@@ -42,13 +42,6 @@ Focused on building scalable apps using NodeJS, NestJS, ExpressJS, Flutter, Reac
 
 ---
 
-### GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=phampquynh&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=phampquynh&layout=compact&theme=tokyonight)
-
----
-
 ### Connect with me
 
 - Facebook: [facebook.com/qpham7286](https://www.facebook.com/qpham7286)  
