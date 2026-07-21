@@ -60,3 +60,9 @@ Focused on building scalable apps using NodeJS, NestJS, ExpressJS, Flutter, Reac
 
 I'm at the beginning of my software journey and love learning by building real-world projects.  
 I believe progress comes from consistent small steps, curiosity, and always improving yesterday’s version of myself.
+## 🛠️ Languages and Tools
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
